@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saheb Kundu - Online Portfolio</title>
+    <style>
+               * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffffff;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        /* Hero / Header Section Container */
+        .hero-section {
+            background-color: #333333;
+            background-image: linear-gradient(to right, rgba(51, 51, 51, 0.95) 45%, rgba(51, 51, 51, 0.3) 100%), 
+                              url('sahebkundu.jpg'); /* Replace with big portrait */
+            background-size: cover;
+            background-position: right center;
+            background-repeat: no-repeat;
+            min-height: 95vh;
+            color: #ffffff;
+            padding: 20px 8% 60px 8%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Navbar Layout */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 10px;
+        }
+        .logo-area h1 {
+            font-size: 1.6rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+        .logo-area p {
+            font-size: 0.8rem;
+            color: #bbbbbb;
+            margin-top: -2px;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+        nav ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.75rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: color 0.2s;
+        }
+        nav ul li a:hover, nav ul li a.active {
+            color: #3fa5f3;
+        }
+
+        /* Hero Main Content Box */
+        .hero-content {
+            max-width: 550px;
+            margin-top: auto;
+            margin-bottom: auto;
+            padding-right: 20px;
+        }
+        .hero-content h2 {
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+        .hero-content p {
+            font-size: 1.1rem;
+            color: #dddddd;
+            margin-bottom: 35px;
+            font-weight: 300;
+        }
+
+        /* UI Buttons Layout */
+        .btn-blue {
+            display: inline-block;
+            background-color: #3b82f6;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 30px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: background-color 0.2s;
+            text-align: center;
+        }
+        .btn-blue:hover {
+            background-color: #1d4ed8;
+        }
+
+        /* About Section Layout */
+        .about-section {
+            padding: 80px 8%;
+            background-color: #ffffff;
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 5%;
+            align-items: center;
+        }
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+        .about-text {
+            padding-left: 20px;
+        }
+        .about-text h3 {
+            font-size: 2.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #111111;
+            margin-bottom: 10px;
+            position: relative;
+        }
+        /* Accent blue line under section title */
+        .about-text h3::after {
+            content: '';
+            display: block;
+            width: 45px;
+            height: 3px;
+            background-color: #3b82f6;
+            margin-top: 15px;
+            margin-bottom: 25px;
+        }
+        .about-text .lead-para {
+            font-size: 1.1rem;
+            color: #444444;
+            margin-bottom: 25px;
+            font-weight: 400;
+        }
+        .about-text .body-para {
+            font-size: 0.9rem;
+            color: #777777;
+            margin-bottom: 35px;
+            text-align: justify;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 900px) {
+            .hero-section {
+                background-image: linear-gradient(to top, rgba(51, 51, 51, 0.95) 70%, rgba(51, 51, 51, 0.5) 100%);
+                padding: 20px 4%;
+            }
+            header {
+                flex-direction: column;
+                gap: 20px;
+                align-items: flex-start;
+            }
+            .about-section {
+                grid-template-columns: 1fr;
+                padding: 60px 4%;
+                gap: 40px;
+            }
+            .about-text {
+                padding-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Hero Section combined to preserve split image block backdrop -->
+    <section class="hero-section" id="home">
+        <header>
+            <div class="logo-area">
+                <h1>Online Portfolio</h1>
+                <p>Building Clean Code, Creating Smart Solutions.</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#skills">Skill</a></li>
+                    <li><a href="#testimonial">Testimonial</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#works">Works</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="card.png">Contact Us</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="hero-content">
+            <h2>Saheb Kundu</h2>
+            <p>Hi, I'm Saheb Kundu. I am a passionate Web Developer currently pursuing my B.Tech (Part 1) at RVSCET. Armed with a solid foundation in HTML5, CSS3, and JavaScript, I love turning creative ideas into functional, interactive web applications.....</p>
+            <a href="card.png" class="btn-blue">Hire Me</a>
+        </div>
+    </section>
+
+    <!-- About Section with split view layout grid -->
+    <section class="about-section" id="about">
+        <div class="about-image">
+            <!-- Replace with your secondary vertical profile picture -->
+            <img src="sahebkundu2.png" alt="Alexander Scottish Portrait">
+        </div>
+        <div class="about-text">
+            <h3>About Me</h3>
+            <p class="lead-para">I Am Aspiring Software Engineer & Web Developer | B.Tech Student at RVSCET.</p>
+            <p class="body-para">
+                My journey into technology began with a curiosity about how things work on the screen. As a current B.Tech Part 1 student at RVS College of Engineering and Technology, I balance my academic coursework with hands-on software development.I specialize in front-end technologies like HTML, CSS, and JavaScript, utilizing tools like CSS Grid to build robust projects from scratch—including an interactive online calculator ecosystem. I look at web design not just as code, but as a way to solve real-world problems. I'm highly motivated to master new backend languages, dive deeper into modern development architectures, and collaborate on innovative engineering solutions.
+            <a href="resume.png" class="btn-blue">Download Resume</a>
+        </div>
+    </section>
+
+</body>
+</html>
